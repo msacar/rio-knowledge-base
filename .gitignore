@@ -84,3 +84,5 @@ Thumbs.db
 # Node modules (for TypeScript projects being indexed)
 node_modules/
 
+codemcp.toml
+
